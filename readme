@@ -1,53 +1,62 @@
 After Glow
 
-A small interactive art thta runs in your browser.
+Tap anywhere on a blank screen and the ring of glowing light spreads out from your finger.
 
-The screen is black. Tap or click anywhere, and glowing rings of light spread out from that spot and slowly fade away. Every tap picks new colors, so no two taps look the same.
+Description
 
+After Glow is a very small interactive animation that runs in the browser. The screen starts completly black. When you tap or click, a thin glowing ring appears at that spot and grows outward until it fades away at the edge of the screen.
 
-Images
+Every tap picks a new color, a bit different from the last one. When rings overlap, their colours add together and get brighter, so tapping a few times quickly makes a nice glowing mix.
 
+It is made with HTML. CSS add Javascript.
 
-![ScreenShot1](<Screenshot (181).png>) 
-
-![ScreenShot2](<Screenshot (180).png>)
-
-![ScreenShot3](<Screenshot (179).png>)
+It works with a mouse, a finger or a stylus, and it is sharp on high-resolution phone screens.
 
 
-if the photos not visible in readme i have added it in files
+Screenshots
+
+https://github.com/arunreddyyy/glow-pulse/blob/93caef3c132c274bc2d6e8f1649a9a5d58c3cc28/Screenshot%20(181).png
+
+https://github.com/arunreddyyy/glow-pulse/blob/93caef3c132c274bc2d6e8f1649a9a5d58c3cc28/Screenshot%20(179).png
+
+https://github.com/arunreddyyy/glow-pulse/blob/93caef3c132c274bc2d6e8f1649a9a5d58c3cc28/Screenshot%20(180).png
+
+Getting started
+
+a modern browser(chrome, safari...)
 
 
-How to run 
+Installing
 
-Clone the git repo
+Download or clone this repo
 
 https://github.com/arunreddyyy/glow-pulse.git
 
-go to the coding platform which you do(Eg: vs code)
-get the cloned files into it and run in you browser
+keep index,html , script.js and style.css in the same folder
 
-             "OR"
+Executing program
 
-Run it through the git repo deployed link, following
+Open index.html in your browser
+Click or tao anywhere to send out a ring
 
-https://arunreddyyy.github.io/glow-pulse/
 
-If you want to make any changes in the code to make it better or any 
+Help
 
-go to the javascript file in the files
+i only see a black screen. That is normal.Nothing happens until you tap or click.
 
-change the the following if you want...
+THe rings are too fast, too slow, thin or dim. Open script.js and chage these numbers:
 
- k < 3 set the rings when we tap
- k * 70 it sets how many different colors the ypu want.
- r.r += 4 speed of the rings.
- g.lineWidth = 3 thickness of the rings.
+r.r += 4 is how fast the rings grows
 
- only change these things other than it dont touch it at all
- 
-I have Used HTML , CSS , and JavaScript to build this web page.
+g.lineWidth = 3 is how thick the ring is
 
-Project Obective
+g.shadowBlur = 18 is how strong the glow is
 
-I wanted to make somthing simple and calm that anyone can play with just by touching the screen.
+The rings move faster on my other screen. The growth speed depends on the how many times the screen refreshes per second, so a 120 hz screen will show faster rings than 60 hz one.
+
+AI usage
+
+I wrote this project my self. I didnt you any AI
+
+AI share of the project code: 0%
+
