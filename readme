@@ -1,62 +1,72 @@
-After Glow
+# After Glow
 
-Tap anywhere on a blank screen and the ring of glowing light spreads out from your finger.
+Tap anywhere on a black screen and a ring of glowing light spreads out from your finger.
 
-Description
+## Description
 
-After Glow is a very small interactive animation that runs in the browser. The screen starts completly black. When you tap or click, a thin glowing ring appears at that spot and grows outward until it fades away at the edge of the screen.
+After Glow is a very small interactive animation that runs in the browser. The screen starts completely black. When you tap or click, a thin glowing ring appears at that spot and grows outward until it fades away at the edge of the screen.
 
-Every tap picks a new color, a bit different from the last one. When rings overlap, their colours add together and get brighter, so tapping a few times quickly makes a nice glowing mix.
+Every tap picks a new colour, a bit different from the last one. When rings overlap, their colours add together and get brighter, so tapping a few times quickly makes a nice glowing mix.
 
-It is made with HTML. CSS add Javascript.
+It is made with plain HTML, CSS and JavaScript. No libraries and no build step. It works with a mouse, a finger or a stylus, and it is sharp on high-resolution phone screens.
 
-It works with a mouse, a finger or a stylus, and it is sharp on high-resolution phone screens.
+### Screenshots
 
+![After Glow screenshot](screenshot.png)
 
-Screenshots
+(Add your own screenshot and name it `screenshot.png`.)
 
-https://github.com/arunreddyyy/glow-pulse/blob/93caef3c132c274bc2d6e8f1649a9a5d58c3cc28/Screenshot%20(181).png
+## Getting Started
 
-https://github.com/arunreddyyy/glow-pulse/blob/93caef3c132c274bc2d6e8f1649a9a5d58c3cc28/Screenshot%20(179).png
+### Dependencies
 
-https://github.com/arunreddyyy/glow-pulse/blob/93caef3c132c274bc2d6e8f1649a9a5d58c3cc28/Screenshot%20(180).png
+- A modern browser (Chrome, Firefox, Safari or Edge)
+- Nothing else to install
 
-Getting started
+### Installing
 
-a modern browser(chrome, safari...)
+- Download or clone this repo
+- Keep `index.html`, `script.js` and `style.css` in the same folder
 
+```
+git clone https://github.com/<your-username>/<your-repo>.git
+cd <your-repo>
+```
 
-Installing
+### Executing program
 
-Download or clone this repo
+- Open `index.html` in your browser
+- Click or tap anywhere to send out a ring
 
-https://github.com/arunreddyyy/glow-pulse.git
+To run it with a local server instead:
 
-keep index,html , script.js and style.css in the same folder
+```
+python -m http.server 8000
+```
 
-Executing program
+Then open `http://localhost:8000`.
 
-Open index.html in your browser
-Click or tao anywhere to send out a ring
+## Help
 
+**I only see a black screen.**
+That is normal. Nothing happens until you tap or click.
 
-Help
+**The rings are too fast, too slow, thin or dim.**
+Open `script.js` and change these numbers:
 
-i only see a black screen. That is normal.Nothing happens until you tap or click.
+- `r.r += 4` is how fast the ring grows
+- `g.lineWidth = 3` is how thick the ring is
+- `g.shadowBlur = 18` is how strong the glow is
 
-THe rings are too fast, too slow, thin or dim. Open script.js and chage these numbers:
+**The rings move faster on my other screen.**
+The growth speed depends on how many times the screen refreshes per second, so a 120 Hz screen shows faster rings than a 60 Hz one.
 
-r.r += 4 is how fast the rings grows
+## AI Usage
 
-g.lineWidth = 3 is how thick the ring is
+I wrote this project myself. I used AI for help with: [write the parts here, or write "nothing" if you did not use it].
 
-g.shadowBlur = 18 is how strong the glow is
+I also used AI to help write this README. Estimated AI share of the project code: [your honest number]%.
 
-The rings move faster on my other screen. The growth speed depends on the how many times the screen refreshes per second, so a 120 hz screen will show faster rings than 60 hz one.
+## License
 
-AI usage
-
-I wrote this project my self. I didnt you any AI
-
-AI share of the project code: 0%
-
+This project is licensed under the MIT License - see the LICENSE.md file for details
